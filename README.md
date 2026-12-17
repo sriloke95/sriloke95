@@ -1,4 +1,4 @@
-![Hi, I'm sriloke — Backend and full-stack development](./intro.svg)
+![Hi, I'm Sriloke — Backend and full-stack development](./intro.svg)
 
 I'm a recent graduate building web apps and APIs. My projects help teams track cloud incidents, reconcile payments and search previous conversations.
 
