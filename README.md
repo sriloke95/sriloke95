@@ -15,7 +15,7 @@ I'm a recent graduate interested in backend and full-stack development. I build 
 - **[AI agent with long-term memory](https://github.com/sriloke95/AI-agent-with-long-memory)** — Retrieve relevant messages from earlier conversations to give a local chatbot context.  
   *Python, Ollama, ChromaDB*
 
-- **[Currency classifier](https://github.com/sriloke95/Fake_Money)** — Compare machine learning classifiers for currency authentication in a Flask app.  
+- **[Currency classifier](https://github.com/sriloke95/currency-classifier)** — Compare machine learning classifiers for currency authentication in a Flask app.  
   *Python, Flask, scikit-learn*
 
 ## Skills
