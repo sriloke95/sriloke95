@@ -1,30 +1,24 @@
-# Hi, I'm @sriloke95
+![Hi, I'm @sriloke95 — Backend and full-stack development](./intro.svg)
 
-I'm a recent graduate interested in backend and full-stack development. I build tools that help people investigate problems, from a cloud incident waiting for a fix to a payment missing from a ledger.
+I'm a recent graduate building web apps and APIs. My projects help teams track cloud incidents, reconcile payments and search previous conversations.
 
-**Currently learning** how to test APIs and evaluate whether a chatbot retrieves the right context from past conversations.
+## 💻 Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0D1726?style=for-the-badge&logo=python&logoColor=FFD43B) ![Java](https://img.shields.io/badge/Java-0D1726?style=for-the-badge&logo=openjdk&logoColor=FF9666) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1726?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-0D1726?style=for-the-badge&logo=sqlite&logoColor=81D4FA) |
+| **Frontend** | React · Streamlit |
+| **Backend** | Node.js · Express · FastAPI · Flask |
+| **Databases** | MongoDB · MySQL · SQLite · ChromaDB |
+| **Tools** | Git · Docker Compose · Ollama |
+
+**Currently learning** how to test APIs and check whether a chatbot retrieves the right context from earlier conversations.
 
 ## Featured projects
 
-- **[CloudResolve](https://github.com/sriloke95/CloudResolve)** — Track cloud incidents from the first report through assignment and fix verification.  
-  *React, Node.js, Express, MongoDB*
+- **[CloudResolve](https://github.com/sriloke95/CloudResolve)** — Track incidents from the first report through assignment and fix verification. *React, Express, MongoDB*
+- **[ReconAI](https://github.com/sriloke95/ReconAI)** — Match bank and ledger entries and investigate discrepancies. *Python, FastAPI, SQLite*
+- **[AI agent with long-term memory](https://github.com/sriloke95/AI-agent-with-long-memory)** — Retrieve relevant messages across chat sessions. *Python, Ollama, ChromaDB*
+- **[Currency classifier](https://github.com/sriloke95/currency-classifier)** — Compare classification algorithms for currency authentication. *Python, Flask*
 
-- **[ReconAI](https://github.com/sriloke95/ReconAI)** — Compare bank and ledger CSVs, review unmatched transactions and investigate discrepancies with SQL.  
-  *Python, FastAPI, Streamlit, SQLite*
-
-- **[AI agent with long-term memory](https://github.com/sriloke95/AI-agent-with-long-memory)** — Retrieve relevant messages from earlier conversations to give a local chatbot context.  
-  *Python, Ollama, ChromaDB*
-
-- **[Currency classifier](https://github.com/sriloke95/currency-classifier)** — Compare machine learning classifiers for currency authentication in a Flask app.  
-  *Python, Flask, scikit-learn*
-
-## Skills
-
-- **Languages** — Python, Java, JavaScript, SQL
-- **Frameworks and libraries** — FastAPI, Express, React, Streamlit, Flask
-- **Databases** — MySQL, SQLite, MongoDB
-- **Tools** — Git, Docker Compose, Ollama
-
-## Contact
-
-For project questions, [open a CloudResolve issue](https://github.com/sriloke95/CloudResolve/issues/new) or [start a ReconAI issue](https://github.com/sriloke95/ReconAI/issues/new).
+**Project questions?** [CloudResolve issues](https://github.com/sriloke95/CloudResolve/issues/new) · [ReconAI issues](https://github.com/sriloke95/ReconAI/issues/new)
